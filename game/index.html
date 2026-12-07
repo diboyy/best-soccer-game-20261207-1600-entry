@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Riverside Derby — a 2-minute neighbourhood soccer match</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0b1026; height: 100%; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center; }
+  #wrap { position: relative; width: 1280px; height: 720px; max-width: 100vw; max-height: 100vh; }
+  canvas { display: block; width: 100%; height: 100%; background: #12351f; cursor: default; }
+  #hint {
+    position: absolute; left: 0; right: 0; bottom: 6px; text-align: center;
+    font: 13px/1.4 system-ui, sans-serif; color: rgba(255,255,255,.75);
+    text-shadow: 0 1px 2px rgba(0,0,0,.8); pointer-events: none; letter-spacing: .02em;
+  }
+</style>
+</head>
+<body>
+  <div id="wrap">
+    <canvas id="game" width="1280" height="720"></canvas>
+    <div id="hint">Arrows / WASD move &nbsp;·&nbsp; X pass &nbsp;·&nbsp; Space shoot &nbsp;·&nbsp; Shift sprint &nbsp;·&nbsp; Click a blue teammate to switch &nbsp;·&nbsp; M mute &nbsp;·&nbsp; Enter start</div>
+  </div>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
